@@ -1,0 +1,15 @@
+---
+title: "10 Data Publication"
+page-layout: full
+---
+
+::: {.callout-note appearance="simple"}
+All slides (`.odp`), worksheets (`.odt`) and the teaching script as spreadsheet (`.ods`):
+[open the folder on GitHub](https://github.com/fairagro/FAIRagro_Modular-RDM-Training-Material/tree/main/Bricks_LibreOffice/10_DataPublication){target="_blank"}
+:::
+
+Click on a brick ID in the first column to open its folder on GitHub.
+
+::: {.teachingscript}
+{{< include ../../Bricks_LibreOffice/10_DataPublication/10_DataPublication_Teachingscript.md >}}
+:::

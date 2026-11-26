@@ -1,0 +1,15 @@
+---
+title: "08 Data Collection"
+page-layout: full
+---
+
+::: {.callout-note appearance="simple"}
+All slides (`.odp`), worksheets (`.odt`) and the teaching script as spreadsheet (`.ods`):
+[open the folder on GitHub](https://github.com/fairagro/FAIRagro_Modular-RDM-Training-Material/tree/main/Bricks_LibreOffice/08_DataCollection){target="_blank"}
+:::
+
+Click on a brick ID in the first column to open its folder on GitHub.
+
+::: {.teachingscript}
+{{< include ../../Bricks_LibreOffice/08_DataCollection/08_DataCollection_Teachingscript.md >}}
+:::
