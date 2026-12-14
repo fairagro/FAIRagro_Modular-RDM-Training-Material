@@ -1,0 +1,32 @@
+---
+title: "Research Data Management for Agrosystem Sciences"
+subtitle: "Modular Training Material for Reuse"
+toc: false
+---
+
+An **Open Educational Resource (OER)** to help you plan, create and conduct training events on
+Research Data Management (RDM) for researchers in the agrosystem sciences.
+
+The material is split into small didactic units called **bricks**. You combine bricks into units,
+and units into a complete training that fits your audience, format and time.
+
+- [About the material](about.qmd): content, brick IDs, colour coding of the slides
+- [How to create a training](how-to.qmd): step-by-step guide
+- [Teaching scripts](teachingscripts/index.qmd): all bricks of the 13 topics with links to the slides
+
+## Slide colour coding
+
+- [■]{.mark-generic} **Petrol**: generic content (discipline-independent RDM topics)
+- [■]{.mark-agro} **Light green**: agrosystem-specific content
+- [■]{.mark-interactive} **Red-orange**: interactive content (exercises, discussions, reflection)
+
+## Downloads
+
+This repository contains the LibreOffice files. PDF and Microsoft Office versions are published on
+[Zenodo](https://zenodo.org/records/20055188) and [Publisso FRL](https://doi.org/10.4126/FRL01-006527953).
+
+## Citation
+
+Boße, S., Rey Mazón, E., Sahwan, W., Singson, L.S., Vedder, L. (2026): *Research Data Management
+for Agrosystem Sciences - Modular Training Material for Reuse* (1.0).
+DOI: [10.4126/FRL01-006527953](https://doi.org/10.4126/FRL01-006527953)

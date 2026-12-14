@@ -1,0 +1,25 @@
+---
+title: "Teaching scripts"
+---
+
+Each topic has its own teaching script. It lists every brick with its ID, learning objectives, content, duration, format, didactic phase (breathing in / breathing out) and additional information to assist in planning your own RDM training.
+
+The brick ID (`XX-XX-XX-XXx`) is part of the file name of the slides, so you can find the matching file for each row of the teaching script.
+
+| No. | Topic |
+|-----|-------|
+| 00 | [Welcome](00_Welcome.qmd) |
+| 01 | [Research Data Management](01_Researchdatamangement.qmd) |
+| 02 | [Good Research Practice](02_GoodResearchPractice.qmd) |
+| 03 | [Research Policies](03_ResearchPolicies.qmd) |
+| 04 | [FAIR Principles](04_FAIR-Principles.qmd) |
+| 05 | [Data Organisation](05_DataOrganisation.qmd) |
+| 06 | [Data Documentation](06_DataDocumentation.qmd) |
+| 07 | [Data Management Plan](07_DataManagementPlan.qmd) |
+| 08 | [Data Collection](08_DataCollection.qmd) |
+| 09 | [Data Storage](09_DataStorage.qmd) |
+| 10 | [Data Publication](10_DataPublication.qmd) |
+| 11 | [Legal Aspects](11_LegalAspects.qmd) |
+| 12 | [Wrap-Up](12_WrapUp.qmd) |
+
+There is also a [teaching script for a complete example training](example-training.qmd).
