@@ -1,0 +1,5 @@
+# Applies to all pages in this folder: adds the slide preview on hover.
+include-after-body:
+  text: |
+    <link rel="stylesheet" href="../slide-preview.css">
+    <script src="../slide-preview.js"></script>

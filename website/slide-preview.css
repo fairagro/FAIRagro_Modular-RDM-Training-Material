@@ -21,7 +21,7 @@
   padding: 0.5rem; /* inner distance between the window border and its content; rem is a unit based on the font size */
   background: #fff;
   border: 1px solid #dee2e6;
-  border-top: 4px solid #006e7a; /* the petrol coloured line above fitting to the menu line*/
+  border-top: 4px solid #0f9884; /* the petrol coloured line above fitting to the menu line*/
   border-radius: 6px; /* ensures rounded corners */
   box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18); /* creates a light shadow to give the effect of a hovering window */
   font-size: 0.8rem;

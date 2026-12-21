@@ -3,6 +3,9 @@ project:
   output-dir: _site
   resources:
     - fonts/
+    - previews/
+    - slide-preview.js
+    - slide-preview.css
 
 website:
   title: "FAIRagro Modular RDM Training Material"
