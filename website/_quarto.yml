@@ -17,8 +17,8 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: about.qmd
-        text: About
+      - href: readme.qmd
+        text: Read me
       - href: how-to.qmd
         text: How to create a training
       - href: teachingscripts/index.qmd

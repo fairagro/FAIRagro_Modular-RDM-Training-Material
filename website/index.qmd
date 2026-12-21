@@ -10,7 +10,7 @@ Research Data Management (RDM) for researchers in the agrosystem sciences.
 The material is split into small didactic units called **bricks**. You combine bricks into units,
 and units into a complete training that fits your audience, format and time.
 
-- [About the material](about.qmd): content, brick IDs, colour coding of the slides
+- [About the material](readme.qmd): content, brick IDs, colour coding of the slides
 - [How to create a training](how-to.qmd): step-by-step guide
 - [Teaching scripts](teachingscripts/index.qmd): all bricks of the 13 topics with links to the slides
 
@@ -23,7 +23,7 @@ and units into a complete training that fits your audience, format and time.
 ## Downloads
 
 This repository contains the LibreOffice files. PDF and Microsoft Office versions are published on
-[Zenodo](https://zenodo.org/records/20055188) and [Publisso FRL](https://doi.org/10.4126/FRL01-006527953).
+[zenodo](https://zenodo.org/records/20055188) and [Publisso FRL](https://doi.org/10.4126/FRL01-006527953).
 
 ## Citation
 
