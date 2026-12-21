@@ -1,0 +1,77 @@
+/* Slide preview that appears when hovering over a brick ID */
+/* sp = slide preview */
+
+/* Keep brick IDs on one line (e.g. 05-02-03) */
+.teachingscript table td:first-child {
+  white-space: nowrap; /* stops a line break from forming; „05-“ / „02-“ / „03“ becomes „05-02-03“ in one line */
+}
+
+/* IDs with a preview get a dotted underline and a magnifier cursor */
+.teachingscript td.has-preview a { /* the class `has-preview` is given by JavaScript, but only for IDs that have previews */
+  text-decoration: underline dotted; /* `underline dotted` shows a dotted underline so the viewer knows that hovering is possible */
+  cursor: zoom-in; /* `cursor: zoom-in` shows a magnifying glass as a cursor */
+}
+
+/* The preview window */
+.slide-preview {
+  position: fixed; /* means: the window will be placed relative to the screen. Where exactly will be calculated by the JavaScript */
+  z-index: 2000; /* lays the window on top otherwise it would be hidden behind the table */
+  width: 440px; /* width of the window */
+  max-width: calc(100vw - 16px); /* ensures that in the case of small screens (e.g. phonescreens) the window will never be bigger than the screen; 100vw is the width of the screen */
+  padding: 0.5rem; /* inner distance between the window border and its content; rem is a unit based on the font size */
+  background: #fff;
+  border: 1px solid #dee2e6;
+  border-top: 4px solid #006e7a; /* the petrol coloured line above fitting to the menu line*/
+  border-radius: 6px; /* ensures rounded corners */
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18); /* creates a light shadow to give the effect of a hovering window */
+  font-size: 0.8rem;
+}
+
+.slide-preview[hidden] { /* JavaScript hides the window by giving it the attribute `hidden` */
+  display: none;
+}
+
+/* Title above the image */
+.slide-preview .sp-title {
+  font-weight: 600; /* semi-bold*/
+  margin-bottom: 0.4rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; /* if the title is too long, it is cut off with "..." instead of wrapping to a second line */
+}
+
+/* The slide image */
+.slide-preview img {
+  display: block;
+  width: 100%; /* fills in the full width of the window */
+  height: auto; /* the height adjusts */
+  border: 1px solid #eee;
+  background: #f6f6f6;
+}
+
+/* Arrows and slide counter below the image */
+.slide-preview .sp-nav {
+  display: flex; /* puts the three elements next to each other */
+  justify-content: space-between; /* `space-between` pushes the arrows to the outside and the counter to the middle */
+  align-items: center;
+  margin-top: 0.4rem;
+}
+
+.slide-preview .sp-nav[hidden] { /*if a presentation has only one slide the arrows will be hidden */
+  display: none;
+}
+
+.slide-preview .sp-nav button { 
+  width: 2.2rem;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+/* colours an arrow slightly petrol if the cursor hovers above it */
+.slide-preview .sp-nav button:hover {
+  background: #e6f1f2;
+}
