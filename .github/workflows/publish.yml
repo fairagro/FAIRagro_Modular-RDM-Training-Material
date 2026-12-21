@@ -1,0 +1,66 @@
+name: Publish Quarto Website
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+
+    # Required by actions/deploy-pages
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install LibreOffice and Fira Sans (for slide previews)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libreoffice-impress fonts-liberation
+          mkdir -p ~/.local/share/fonts
+          for style in Regular Italic Medium SemiBold Bold BoldItalic Light; do
+            curl -fsSL -o ~/.local/share/fonts/FiraSans-$style.ttf \
+              https://github.com/google/fonts/raw/main/ofl/firasans/FiraSans-$style.ttf
+          done
+          fc-cache -f
+
+      - name: Create slide previews
+        run: |
+          pip install pymupdf
+          python website/scripts/make_previews.py
+
+      - name: Setup Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Render website
+        run: quarto render website
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: website/_site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
