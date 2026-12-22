@@ -47,10 +47,6 @@ We also provide an example of how the Bricks could be used to create a four-hour
 - **d** Contents responsibility for the following topics: 02_GoodResearchPractice, 03_ResearchPolicies, 11_LegalAspects
 - **e** Contents responsibility for the following topics: 05_DataOrganisation, 06_DataDocumentation
 
-## Version
-
-This is Version 1.0.
-
 ## Citation
 
 Boße, S., Rey Mazón, E., Sahwan, W., Singson, L.S., Vedder, L. (2026): *Research Data Management for Agrosystem Sciences - Modular Training Material for Reuse* (1.0), DOI: https://doi.org/10.4126/FRL01-006527953
