@@ -3,10 +3,10 @@
 ## Research Data Management for Agrosystem Sciences - Modular Training Material for Reuse
 
 ### Important Information
-This is a work-in-progress repository, where all FAIRagro training material is stored and updated in a Libre-Office file format. 
+This is a work-in-progress repository, where all FAIRagro training material is stored and updated in a Libre-Office file format. [Install free open source software LibreOffice](https://www.libreoffice.org/) for working with this material.
 The training material can be assessed via the [GitHub Repository](https://github.com/fairagro/FAIRagro_Modular-RDM-Training-Material) or the Web Interface created with quarto.
 
-You can find the first ready to use version of our modular training material on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953), were the material is available in MicrosoftOffice and pdf format as well as LibreOffice format. A [screencast tutorial](https://doi.org/10.5281/zenodo.22686654) helps unterstanding how to use the material.
+You can also find the first ready to use version of our modular training material on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953), were the material is available in MicrosoftOffice and pdf format as well as LibreOffice format. A [screencast tutorial](https://doi.org/10.5281/zenodo.22686654) helps unterstanding how to use the material.
 
 Please feel free to provide feedback and contribute by updating or adding further material. You can do this by either forking the Git repository and creating pull requests, or contacting us at training@fairagro.net.
 
@@ -24,8 +24,8 @@ We also provide an example of how the Bricks could be used to create a four-hour
 
 ### Technical implementation
 
-Technical implementation of GitRepository: Sophie Boße, Haffsa Zainou
-Technical implementation of GitHub Pages & quarto: Hafssa Zainou
+- Technical implementation of GitRepository: Sophie Boße, Haffsa Zainou
+- Technical implementation of Web Interface: Hafssa Zainou
 
 ### Authors
 
@@ -105,7 +105,12 @@ This publication includes:
 - Bricks_Libreoffice: presentation slides as odp, teaching script as ods, worksheets as odt
 - FAIRagro Example Training: Slides (odp), Teachingsscript (ods), Worksheets (odt) and Recording (mp4) of an four hour example training session 
 
-In this git repo just libre office formats are included. If you want to work with microsoft office or pdf, please see the publication of Version 1.0 on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953).
+For FAIRagro internal use only:
+- FAIRagro_Trainings_planned: training material for specific trainings FAIRagro is conducting is stored and edited here
+- Work-in-Progress_things-to-add-in-Bricks: temporal storage of training material that still needs to be adapted and included into Brick-Foldersystem
+- .github/workflows; website; .gitattributes, .gitignore: elements of the technical structure of the repository
+
+In this git repository just libre office formats are included. If you want to work with microsoft office or pdf, please see the publication of Version 1.0 on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953).
 
 ## Slide Design and Visual Structure
 
