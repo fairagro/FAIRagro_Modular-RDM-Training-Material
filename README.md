@@ -2,8 +2,30 @@
 
 ## Research Data Management for Agrosystem Sciences - Modular Training Material for Reuse
 
-### !Disclaimer!
-This git repo is still unter construction. You can find the first ready to use version of our modular training material on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953).
+### Important Information
+This is a work-in-progress repository, where all FAIRagro training material is stored and updated in a Libre-Office file format. [Install free open source software LibreOffice](https://www.libreoffice.org/) for working with this material.
+The training material can be assessed via the [GitHub Repository](https://github.com/fairagro/FAIRagro_Modular-RDM-Training-Material) or the Web Interface created with quarto.
+
+You can also find the first ready to use version of our modular training material on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953), were the material is available in MicrosoftOffice and pdf format as well as LibreOffice format. A [screencast tutorial](https://doi.org/10.5281/zenodo.22686654) helps unterstanding how to use the material.
+
+Please feel free to provide feedback and contribute by updating or adding further material. You can do this by either forking the Git repository and creating pull requests, or contacting us at training@fairagro.net.
+
+## Description
+
+This is an extensive Open Educational Resource (OER) comprising training materials designed to help you plan, create and conduct training events on Research Data Management (RDM) for agrosystem science researchers.
+
+These resources include presentation slides, presenter notes, teaching scripts with learning objectives, worksheets and a recording of an RDM training session, as well as a guide on how to create a training session.
+
+All resources are structured and described in accordance with the EduBrick concept, whereby the teaching resources are broken down into the smallest didactic unit, called 'Bricks', which can be used to create targeted learning/teaching units for training events tailored to the respective needs.
+
+To enhance reusability, all materials are provided in open format (odp, odt, ods) in our git repo, as well as in multiple formats on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953) and are openly licensed.
+
+We also provide an example of how the Bricks could be used to create a four-hour online training course, including a teaching script, presentation slides, worksheets and a video recording of the training course.
+
+### Technical implementation
+
+- Technical implementation of GitRepository: Sophie Boße, Haffsa Zainou
+- Technical implementation of Web Interface: Hafssa Zainou
 
 ### Authors
 
@@ -25,10 +47,6 @@ This git repo is still unter construction. You can find the first ready to use v
 - **d** Contents responsibility for the following topics: 02_GoodResearchPractice, 03_ResearchPolicies, 11_LegalAspects
 - **e** Contents responsibility for the following topics: 05_DataOrganisation, 06_DataDocumentation
 
-## Version
-
-This is Version 1.0.
-
 ## Citation
 
 Boße, S., Rey Mazón, E., Sahwan, W., Singson, L.S., Vedder, L. (2026): *Research Data Management for Agrosystem Sciences - Modular Training Material for Reuse* (1.0), DOI: https://doi.org/10.4126/FRL01-006527953
@@ -36,14 +54,6 @@ Boße, S., Rey Mazón, E., Sahwan, W., Singson, L.S., Vedder, L. (2026): *Resear
 ## Persistent Identifier
 
 DOI: 10.4126/FRL01-006527953
-
-## Acknowledgements
-
-Many of the slides are based on templates and prior work by Justine Vandendorp. We gratefully acknowledge her contributions to the development of these materials.
-
-We also extend our sincere thanks to Hafssa Zainou and Anna Schlimbach for their valuable assistance in the structuring and formatting of the materials.
-
-This work was created as part of the NFDI consortium FAIRagro (www.fairagro.net). We gratefully acknowledge the financial support of the German Research Foundation (DFG) – project number 501899475.
 
 ## License
 
@@ -62,18 +72,6 @@ Agrosystem Science Research
 ## Language
 
 English
-
-## Description
-
-This is an extensive Open Educational Resource (OER) comprising training materials designed to help you plan, create and conduct training events on Research Data Management (RDM) for agrosystem science researchers.
-
-These resources include presentation slides, presenter notes, teaching scripts with learning objectives, worksheets and a recording of an RDM training session, as well as a guide on how to create a training session.
-
-All resources are structured and described in accordance with the EduBrick concept, whereby the teaching resources are broken down into the smallest didactic unit, called 'Bricks', which can be used to create targeted learning/teaching units for training events tailored to the respective needs.
-
-To enhance reusability, all materials are provided in open format in our git repo, as well as in multiple formats on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953) and are openly licensed.
-
-We also provide an example of how the Bricks could be used to create a four-hour online training course, including a teaching script, presentation slides, worksheets and a video recording of the training course.
 
 ## Keywords
 
@@ -103,7 +101,12 @@ This publication includes:
 - Bricks_Libreoffice: presentation slides as odp, teaching script as ods, worksheets as odt
 - FAIRagro Example Training: Slides (odp), Teachingsscript (ods), Worksheets (odt) and Recording (mp4) of an four hour example training session 
 
-In this git repo just libre office formats are included. If you want to work with microsoft office or pdf, please see the publication of Version 1.0 on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953).
+For FAIRagro internal use only:
+- FAIRagro_Trainings_planned: training material for specific trainings FAIRagro is conducting is stored and edited here
+- Work-in-Progress_things-to-add-in-Bricks: temporal storage of training material that still needs to be adapted and included into Brick-Foldersystem
+- .github/workflows; website; .gitattributes, .gitignore: elements of the technical structure of the repository
+
+In this git repository just libre office formats are included. If you want to work with microsoft office or pdf, please see the publication of Version 1.0 on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953).
 
 ## Slide Design and Visual Structure
 
@@ -305,3 +308,11 @@ For this example the following materials are included:
 - Biernacka, Katarzyna, et al. “Train-the-Trainer-Konzept zum Thema Forschungsdatenmanagement.” Zenodo, 14 Dec. 2023. DOI.org (Datacite), https://doi.org/10.5281/ZENODO.1215376.
 - Brilhaus, Dominik, et al. “One Resource to Teach Them All.” *Proceedings of the Conference on Research Data Infrastructure*, vol. 1, Sept. 2023. DOI.org (Crossref), https://doi.org/10.52825/cordi.v1i.267.
 - Petersen, Britta, et al. *Learning Objectives Matrix on the Topic of Research Data Management (RDM).* July 2025. DOI.org (Datacite), https://doi.org/10.5281/ZENODO.15846806.
+
+## Acknowledgements
+
+Many of the slides are based on templates and prior work by Justine Vandendorp. We gratefully acknowledge her contributions to the development of these materials.
+
+We also extend our sincere thanks to Hafssa Zainou and Anna Schlimbach for their valuable assistance in the structuring and formatting of the materials.
+
+This work was created as part of the NFDI consortium FAIRagro (www.fairagro.net). We gratefully acknowledge the financial support of the German Research Foundation (DFG) – project number 501899475.
