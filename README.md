@@ -1,6 +1,8 @@
-# READ ME
 
-# Research Data Management for Agrosystem Sciences - Modular Training Material for Reuse
+# Research Data Management for Agrosystem Sciences
+Modular Training Material for Reuse
+
+# READ ME
 
 ## Important Information
 This is a work-in-progress repository, where all FAIRagro training material is stored and updated in a Libre-Office file format. [Install free open source software LibreOffice](https://www.libreoffice.org/) for working with this material.
