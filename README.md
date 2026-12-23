@@ -1,8 +1,10 @@
+
+# Research Data Management for Agrosystem Sciences
+Modular Training Material for Reuse
+
 # READ ME
 
-## Research Data Management for Agrosystem Sciences - Modular Training Material for Reuse
-
-### Important Information
+## Important Information
 This is a work-in-progress repository, where all FAIRagro training material is stored and updated in a Libre-Office file format. [Install free open source software LibreOffice](https://www.libreoffice.org/) for working with this material.
 The training material can be accessed via the [GitHub Repository](https://github.com/fairagro/FAIRagro_Modular-RDM-Training-Material) or the Web Interface created with quarto.
 
@@ -21,6 +23,8 @@ All resources are structured and described in accordance with the EduBrick conce
 To enhance reusability, all materials are provided in open format (odp, odt, ods) in our git repo, as well as in multiple formats on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953) and are openly licensed.
 
 We also provide an example of how the Bricks could be used to create a four-hour online training course, including a teaching script, presentation slides, worksheets and a video recording of the training course.
+
+## Bibliographic information
 
 ### Technical implementation
 
@@ -47,15 +51,15 @@ We also provide an example of how the Bricks could be used to create a four-hour
 - **d** Contents responsibility for the following topics: 02_GoodResearchPractice, 03_ResearchPolicies, 11_LegalAspects
 - **e** Contents responsibility for the following topics: 05_DataOrganisation, 06_DataDocumentation
 
-## Citation
+### Citation
 
 Boße, S., Rey Mazón, E., Sahwan, W., Singson, L.S., Vedder, L. (2026): *Research Data Management for Agrosystem Sciences - Modular Training Material for Reuse* (1.0), DOI: https://doi.org/10.4126/FRL01-006527953
 
-## Persistent Identifier
+### Persistent Identifier
 
 DOI: 10.4126/FRL01-006527953
 
-## License
+### License
 
 This work is licensed under CC BY 4.0:
 
@@ -65,15 +69,15 @@ Image credits are always indicated in the slides.
 
 If multiple images are used on one slide, licenses are listed in reading order: From top left to bottom right.
 
-## Discipline
+### Discipline
 
 Agrosystem Science Research
 
-## Language
+### Language
 
 English
 
-## Keywords
+### Keywords
 
 Research Data Management, Open Educational Resource, EduBricks, Agrosystem Science Research, FAIRagro, Training material
 
@@ -101,10 +105,15 @@ This publication includes:
 - Bricks_Libreoffice: presentation slides as odp, teaching script as ods, worksheets as odt
 - FAIRagro Example Training: Slides (odp), Teachingsscript (ods), Worksheets (odt) and Recording (mp4) of an four hour example training session 
 
-For FAIRagro internal use only:
-- FAIRagro_Trainings_planned: training material for specific trainings FAIRagro is conducting is stored and edited here
-- Work-in-Progress_things-to-add-in-Bricks: temporal storage of training material that still needs to be adapted and included into Brick-Foldersystem
-- .github/workflows; website; .gitattributes, .gitignore: elements of the technical structure of the repository
+- FAIRagro_internal: For FAIRagro internal use only
+  - FAIRagro_Trainings_planned: training material for specific trainings FAIRagro is conducting is stored and edited here
+  - Work-in-Progress_things-to-add-in-Bricks: temporal storage of training material that still needs to be adapted and included into Brick-Foldersystem
+
+- technical elements (don't edit!)
+  - website
+  - .github/workflows
+  - .gitattributes
+  - .gitignore
 
 In this git repository just libre office formats are included. If you want to work with microsoft office or pdf, please see the publication of Version 1.0 on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953).
 
@@ -154,7 +163,7 @@ Bricks are stored in topic-based folders.
 
 Many bricks can be used in both online and in-person formats. Where necessary, format-specific variants are provided and clearly marked.
 
-## From Bricks to Units to Disseminations
+### From Bricks to Units to Disseminations
 
 The modular structure enables flexible recombination:
 
@@ -252,7 +261,9 @@ This corresponds to the numbers of:
 - The ID is included in the file name.
 - The ID links directly to the detailed description in the corresponding Teachingscript.
 
-## The Teaching Script
+## Didactic Concept
+
+### The Teaching Script
 
 Each main topic folder contains a teaching script.
 
@@ -271,7 +282,7 @@ For every brick, the teaching script provides:
 - Additional comments
 - Didactic concept (“breathing in and breathing out”)
 
-## Didactic Concept: Breathing In and Breathing Out
+### Breathing In and Breathing Out
 
 The pedagogical approach alternates between:
 
