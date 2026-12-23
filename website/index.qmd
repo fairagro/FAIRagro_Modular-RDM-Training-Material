@@ -10,20 +10,85 @@ Research Data Management (RDM) for researchers in the agrosystem sciences.
 The material is split into small didactic units called **bricks**. You combine bricks into units,
 and units into a complete training that fits your audience, format and time.
 
-- [About the material](readme.qmd): content, brick IDs, colour coding of the slides
-- [How to create a training](how-to.qmd): step-by-step guide
-- [Teaching scripts](teachingscripts/index.qmd): all bricks of the 13 topics with links to the slides
+## What you'll find here
+
+:::: {.home-cards}
+
+::: {.home-card .featured}
+[Start here]{.start-badge}
+[]{.bi .bi-table .card-icon}
+
+[Teaching scripts](teachingscripts/index.qmd){.card-title}
+
+The teaching scripts for all 13 topics, with didactic information for every brick. Hover over a brick ID to preview its slides, download the files you need, or build your own teaching script from the empty template.
+:::
+
+::: {.home-card}
+[]{.bi .bi-journal-text .card-icon}
+
+[README](readme.qmd){.card-title}
+
+All information about the material: bibliographic details, a description of the content, the brick concept and how the brick IDs work.
+:::
+
+::: {.home-card}
+[]{.bi .bi-signpost-split .card-icon}
+
+[How to create a training](how-to.qmd){.card-title}
+
+A step-by-step guide to planning and putting together a training tailored to your audience.
+:::
+
+::::
+
+New here? Watch our [screencast tutorial](https://doi.org/10.5281/zenodo.22686654) for a short walkthrough.
+
+## Bricks
+
+The material follows the EduBricks concept of the NFDI Section Education & Training: all content is
+broken down into **bricks**, the smallest didactic unit. Each brick
+
+- has its own learning objective(s), based on the learning objectives matrix for RDM (Petersen et al., 2025)
+- has a unique ID, which is part of the file name and links the brick to its row in the teaching script
+- consists of presentation slides with detailed speaker notes and may include additional materials such as worksheets
+
+Many bricks work for both online and in-person trainings. Where needed, format-specific variants
+are provided and marked with a letter in the ID (e.g. *a* and *b*).
+
+Bricks are combined into thematic **units**, and units into a complete training, depending on your
+target group, format, available time and learning objectives.
+
+## File formats
+
+All files in this repository are in open LibreOffice formats: slides as `.odp`, teaching scripts as `.ods`
+and worksheets as `.odt`. To open and edit them, you need the free and open-source software
+[LibreOffice](https://www.libreoffice.org/).
+
+Version 1.0 of the material is also available in Microsoft Office and PDF format on
+[zenodo](https://zenodo.org/records/20055188) and [Publisso FRL](https://doi.org/10.4126/FRL01-006527953).
 
 ## Slide colour coding
+
+There is a coloured mark in the top right corner of every slide:
 
 - [■]{.mark-generic} **Petrol**: generic content (discipline-independent RDM topics)
 - [■]{.mark-agro} **Light green**: agrosystem-specific content
 - [■]{.mark-interactive} **Red-orange**: interactive content (exercises, discussions, reflection)
 
-## Downloads
+## How to access the material
 
-This repository contains the LibreOffice files. PDF and Microsoft Office versions are published on
-[zenodo](https://zenodo.org/records/20055188) and [Publisso FRL](https://doi.org/10.4126/FRL01-006527953).
+1. **On this website:** browse the [teaching scripts](teachingscripts/index.qmd) and preview the slides
+   of every brick. The website is updated automatically whenever the material in the repository changes.
+2. **In the [GitHub repository](https://github.com/fairagro/FAIRagro_Modular-RDM-Training-Material):**
+   all files (slides, teaching scripts, worksheets) to download and edit. The links on the brick IDs
+   and in the info boxes on this website lead you directly to the right folder.
+3. **On [zenodo](https://zenodo.org/records/20055188) and [Publisso FRL](https://doi.org/10.4126/FRL01-006527953):**
+   the published, citable version 1.0 in LibreOffice, Microsoft Office and PDF format.
+
+Our [screencast tutorial](https://doi.org/10.5281/zenodo.22686654) shows how to use the material.
+
+We welcome feedback and contributions: fork the repository and open a pull request, or contact us
+at [training@fairagro.net](mailto:training@fairagro.net).
 
 ## Citation
 

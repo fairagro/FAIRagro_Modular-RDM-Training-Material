@@ -4,9 +4,9 @@
 
 ### Important Information
 This is a work-in-progress repository, where all FAIRagro training material is stored and updated in a Libre-Office file format. [Install free open source software LibreOffice](https://www.libreoffice.org/) for working with this material.
-The training material can be assessed via the [GitHub Repository](https://github.com/fairagro/FAIRagro_Modular-RDM-Training-Material) or the Web Interface created with quarto.
+The training material can be accessed via the [GitHub Repository](https://github.com/fairagro/FAIRagro_Modular-RDM-Training-Material) or the Web Interface created with quarto.
 
-You can also find the first ready to use version of our modular training material on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953), were the material is available in MicrosoftOffice and pdf format as well as LibreOffice format. A [screencast tutorial](https://doi.org/10.5281/zenodo.22686654) helps unterstanding how to use the material.
+You can also find the first ready to use version of our modular training material on [zenodo](https://zenodo.org/records/20055188) or [Publisso FRL](https://doi.org/10.4126/FRL01-006527953), where the material is available in MicrosoftOffice and pdf format as well as LibreOffice format. A [screencast tutorial](https://doi.org/10.5281/zenodo.22686654) helps understanding how to use the material.
 
 Please feel free to provide feedback and contribute by updating or adding further material. You can do this by either forking the Git repository and creating pull requests, or contacting us at training@fairagro.net.
 
@@ -24,7 +24,7 @@ We also provide an example of how the Bricks could be used to create a four-hour
 
 ### Technical implementation
 
-- Technical implementation of GitRepository: Sophie Boße, Haffsa Zainou
+- Technical implementation of GitRepository: Sophie Boße, Hafssa Zainou
 - Technical implementation of Web Interface: Hafssa Zainou
 
 ### Authors
@@ -46,10 +46,6 @@ We also provide an example of how the Bricks could be used to create a four-hour
 - **c** Contents responsibility for the following topics: 07_DataManagementPlan, 10_Publication
 - **d** Contents responsibility for the following topics: 02_GoodResearchPractice, 03_ResearchPolicies, 11_LegalAspects
 - **e** Contents responsibility for the following topics: 05_DataOrganisation, 06_DataDocumentation
-
-## Version
-
-This is Version 1.0.
 
 ## Citation
 

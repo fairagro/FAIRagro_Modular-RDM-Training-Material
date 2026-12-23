@@ -38,3 +38,71 @@
 .mark-generic { color: #0f9884; }
 .mark-agro { color: #6abf5c; }
 .mark-interactive { color: #f26e5f; }
+
+/* Cards on the home page ("What you'll find here") */
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.home-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  background: #fff;
+  border: 1px solid #dee2e6;
+  border-top: 4px solid #0f9884;
+  border-radius: 8px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.home-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.home-card p {
+  margin-bottom: 0.5rem;
+}
+
+.home-card .card-icon {
+  display: block;
+  font-size: 2rem;
+  line-height: 1;
+  color: #0f9884;
+  margin-bottom: 0.25rem;
+}
+
+.home-card .card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home-card .card-title::before {
+  /* makes the whole card clickable */
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.home-card.featured {
+  background: #f1f9f7;
+  border-color: #0f9884;
+  border-top-width: 6px;
+}
+
+.home-card .start-badge {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: #0f9884;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
